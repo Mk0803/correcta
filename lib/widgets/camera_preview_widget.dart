@@ -21,10 +21,10 @@ class CameraPreviewWidget extends StatelessWidget {
         return LayoutBuilder(
           builder: (context, constraints) {
             final double aspect =
-                cameraProvider.cameraController!.value.aspectRatio;
+                1/cameraProvider.cameraController!.value.aspectRatio;
 
-            return Center(
-              child: AspectRatio(
+
+              return AspectRatio(
                 aspectRatio: aspect, // Ensures no stretch
                 child: LayoutBuilder(
                   builder: (context, cameraConstraints) {
@@ -57,8 +57,8 @@ class CameraPreviewWidget extends StatelessWidget {
                     );
                   },
                 ),
-              ),
-            );
+              );
+
           },
         );
       },

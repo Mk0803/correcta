@@ -14,10 +14,10 @@ late List<CameraDescription> cameras;
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   cameras = await availableCameras();
-  runApp(MyApp());
+  runApp(Correcta());
 }
 
-class MyApp extends StatelessWidget {
+class Correcta extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MultiProvider(
